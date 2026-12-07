@@ -26,6 +26,7 @@ This repository holds the plugin manifest and docs only. The server itself is cl
   }
   ```
 
+- **Gemini:** on a computer, open [gemini.google.com/customize/connectors](https://gemini.google.com/customize/connectors), click **+ Custom** (top right), paste the server URL, then **Next** and **Connect**, and click **Connect** on the WA MCP page. Once added, it works in the Gemini phone app too. No **+ Custom**? Use [Developer Mode](https://gemini.google.com/devmode).
 - **Any other MCP client:** add the server URL above as a remote (HTTP) MCP server.
 
 ### Claude Code
