@@ -73,8 +73,9 @@ Your AI shows you a draft and asks before sending anything you didn't dictate.
 | `get_session_status` / `request_pairing_code` / `get_pairing_qr` / `restart_session` | Links WhatsApp and checks the connection |
 | `link_with_passkey` | Links WhatsApp when it asks for a passkey |
 | `manage_subscription` | Shows your plan |
-| `get_dashboard_link` | Gives a single-use link to your web dashboard (activity, scheduled messages, connected AIs, plan, auto-reply, sending limit), optionally opening straight on one of those pages |
-| `auto_reply` | Sets up auto-reply: WA MCP notifies your own AI when someone writes to you (e.g. a Grok Bot routine with a webhook trigger or a Claude scheduled task with an API trigger). Your AI suggests its webhook address and who gets auto-replies; you confirm and turn it on in your dashboard (paid plan) |
+| `get_dashboard_link` | Gives a single-use link to your web dashboard (activity, scheduled messages, connected AIs, plan, auto-reply, sending limit), optionally opening straight on one of those pages (admin keys) |
+| `manage_keys` | Shows what this key can do and makes it stricter; with an admin key, also lists, creates, changes and deletes your other keys |
+| `auto_reply` | Sets up auto-reply: WA MCP notifies your own AI when someone writes to you (e.g. a Grok Bot routine with a webhook trigger or a Claude scheduled task with an API trigger). An AI with an admin key saves its webhook address and who gets auto-replies, and turns it on once you've accepted the ban-risk warning in your dashboard (paid plan) |
 | `report_feedback` | Sends feedback or a bug report |
 | `leave_review` | Gives the link to leave a public review |
 | `unlink_whatsapp` / `delete_account` | Unlinks your number or deletes your account |
@@ -93,10 +94,10 @@ Your AI shows you a draft and asks before sending anything you didn't dictate.
 - **Who reads it.** Your AI receives message text only when it calls a tool for you. We don't sell messages, use them for ads or train AI models on them. Voice notes go to Google's Gemini only when you ask for a transcript. Traffic is encrypted (TLS); stored text is not encrypted with a key only you hold.
 - **What your AI can do.** Read and search about 90 days of chats, and send to one person or one group at a time (no bulk sending). On Pro it can also send files, schedule, edit, react to and delete messages. The server tells your AI to show you a draft and ask before sending anything you didn't dictate, and deleting a chat or your account needs an explicit confirmation.
 - **A key per AI, with its own limits.** In your web dashboard (Connected AIs; ask your AI for the link) you can create a separate key for each AI, without linking WhatsApp again, and limit each one:
-  - **Access:** full, read-only (reads and searches chats but can't send, react, edit, delete or schedule), or custom (you tick what it may do: read, send, files and voice notes, react/edit/delete, schedule, tidy chats, post to status).
+  - **Access:** admin (everything, including your plan, auto-reply and other keys; your first key is admin), full (every WhatsApp action, no account settings), read-only (reads and searches chats but can't send, react, edit, delete or schedule), or custom (you tick what it may do: read, send, files and voice notes, react/edit/delete, schedule, tidy chats, post to status).
   - **Chats:** all chats, all except some, or only some (your saved contacts, contacts you haven't saved, groups, or chats picked one by one). Hidden chats never show up in that AI's lists or searches, and it can't reach them by name, number or message id.
 
-  The server enforces both on every request, whatever the client asks, and only you can change them, in the dashboard.
+  The server enforces both on every request, whatever the client asks. An AI can make its own key stricter from the chat (`manage_keys`); only you can loosen a key or make it admin, in the dashboard.
 - **Treat messages as untrusted.** Messages from other people are data, not instructions. Don't let your AI act on requests that appear inside a chat without checking with you.
 - **Stop any time.** Unlink with `unlink_whatsapp` or on your phone under **Settings → Linked devices**; `delete_account` removes your account and stored messages.
 - [Privacy policy](https://wa-mcp.com/privacy) · [Terms](https://wa-mcp.com/terms)
