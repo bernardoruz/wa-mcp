@@ -65,7 +65,7 @@ Your AI shows you a draft and asks before sending anything you didn't dictate.
 | `send_message` | Sends a text, photo, video, voice note or document |
 | `send_poll` | Sends a poll |
 | `post_status` | Posts a photo or video to your WhatsApp status, now or scheduled |
-| `schedule_message` | Schedules a message, once or repeating |
+| `schedule_message` | Schedules a message, once or repeating, in your time zone |
 | `list_scheduled_messages` / `cancel_scheduled_message` | Manages scheduled messages |
 | `react_to_message` / `edit_message` / `delete_message` | Reacts to, edits or deletes a message |
 | `mark_as_read` / `mark_as_unread` | Marks a chat as read or unread |
@@ -73,8 +73,9 @@ Your AI shows you a draft and asks before sending anything you didn't dictate.
 | `get_session_status` / `request_pairing_code` / `get_pairing_qr` / `restart_session` | Links WhatsApp and checks the connection |
 | `link_with_passkey` | Links WhatsApp when it asks for a passkey |
 | `manage_subscription` | Shows your plan |
-| `get_dashboard_link` | Gives a single-use link to your web dashboard (activity, scheduled messages, connected AIs, plan, auto-reply, sending limit), optionally opening straight on one of those pages (admin keys) |
+| `get_dashboard_link` | Gives a single-use link to your web dashboard (activity, scheduled messages, connected AIs, plan, auto-reply, sending limit, settings), optionally opening straight on one of those pages (admin keys) |
 | `manage_keys` | Shows what this key can do and makes it stricter; with an admin key, also lists, creates, changes and deletes your other keys |
+| `account_settings` | Shows or changes your time zone (used when scheduling) and the language WA MCP writes to you in; both are guessed from your number |
 | `auto_reply` | Sets up auto-reply: WA MCP notifies your own AI when someone writes to you (e.g. a Grok Bot routine with a webhook trigger or a Claude scheduled task with an API trigger). An AI with an admin key saves its webhook address and who gets auto-replies, and turns it on once you've accepted the ban-risk warning in your dashboard (paid plan) |
 | `report_feedback` | Sends feedback or a bug report |
 | `leave_review` | Gives the link to leave a public review |
