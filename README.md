@@ -102,6 +102,10 @@ Your AI shows you a draft and asks before sending anything you didn't dictate.
 - **Stop any time.** Unlink with `unlink_whatsapp` or on your phone under **Settings → Linked devices**; `delete_account` removes your account and stored messages.
 - [Privacy policy](https://wa-mcp.com/privacy) · [Terms](https://wa-mcp.com/terms)
 
+## Other ways to connect WhatsApp to AI
+
+[connect-whatsapp-to-ai](https://github.com/bernardoruz/connect-whatsapp-to-ai) is a public list, maintained by WA MCP, of what each AI app (ChatGPT, Claude, Grok Bot, Gemini, Muse) needs to add a WhatsApp connector, as tested, and which hosted and self-hosted options work in each.
+
 ## Support
 
 support@wa-mcp.com
