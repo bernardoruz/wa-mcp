@@ -16,7 +16,7 @@ This repository holds the plugin manifest and docs only. The server itself is cl
 
 **Server URL:** `https://server.wa-mcp.com/mcp` (Streamable HTTP, OAuth)
 
-- **Cursor / Grok Bot:** install WA MCP from the marketplace, or add it to your `mcp.json`:
+- **Grok Build (formerly Cursor) / Grok Bot:** install WA MCP from the marketplace, or add it to your `mcp.json`:
 
   ```json
   {
