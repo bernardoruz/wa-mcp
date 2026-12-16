@@ -66,7 +66,8 @@ Your AI shows you a draft and asks before sending anything you didn't dictate.
 | `send_poll` | Sends a poll |
 | `post_status` | Posts a photo or video to your WhatsApp status, now or scheduled |
 | `schedule_message` | Schedules a message, once or repeating, in your time zone |
-| `list_scheduled_messages` / `cancel_scheduled_message` | Manages scheduled messages |
+| `set_reminder` | Sets a reminder for you, once or repeating, that Walfred by WA MCP sends to your WhatsApp at that time (free on every plan) |
+| `list_scheduled_messages` / `cancel_scheduled_message` | Manages scheduled messages and reminders |
 | `react_to_message` / `edit_message` / `delete_message` | Reacts to, edits or deletes a message |
 | `mark_as_read` / `mark_as_unread` | Marks a chat as read or unread |
 | `delete_chat` / `archive_chat` | Deletes or archives a whole chat |
@@ -75,7 +76,7 @@ Your AI shows you a draft and asks before sending anything you didn't dictate.
 | `manage_subscription` | Shows your plan |
 | `get_dashboard_link` | Gives a single-use link to your web dashboard (activity, scheduled messages, connected AIs, plan, auto-reply, sending limit, settings), optionally opening straight on one of those pages (admin keys) |
 | `manage_keys` | Shows what this key can do and makes it stricter; with an admin key, also lists, creates, changes and deletes your other keys |
-| `account_settings` | Shows or changes your time zone (used when scheduling) and the language WA MCP writes to you in; both are guessed from your number |
+| `account_settings` | Shows or changes your time zone (used when scheduling) and the language WA MCP writes to you in, both guessed from your number, and whether Walfred tells you when a scheduled message wasn't sent (on by default) |
 | `auto_reply` | Sets up auto-reply: WA MCP notifies your own AI when someone writes to you (e.g. a Grok Bot routine with a webhook trigger or a Claude scheduled task with an API trigger). An AI with an admin key saves its webhook address and who gets auto-replies, and turns it on once you've accepted the ban-risk warning in your dashboard (paid plan) |
 | `report_feedback` | Sends feedback or a bug report |
 | `leave_review` | Gives the link to leave a public review |
@@ -83,7 +84,7 @@ Your AI shows you a draft and asks before sending anything you didn't dictate.
 
 ## Plans
 
-- **Free:** no time limit and no request cap. Reads, summarizes and searches 90 days of history, and sends text replies to people who've written to you. Messages you send on the free plan end with a visible "Sent via wa-mcp.com" line; the send tool's description says so, so your AI knows before it sends. Pro removes it. Every new number also starts with 1 hour of full Pro.
+- **Free:** no time limit and no request cap. Reads, summarizes and searches 90 days of history, and sends text replies to people who've written to you. Messages you send on the free plan end with a visible "Sent via wa-mcp.com" line; the send tool's description says so, so your AI knows before it sends. Pro removes it. Every new number also starts with 1 hour of full Pro. Reminders and Walfred's notices about scheduled messages that weren't sent are free on every plan.
 - **Pro** (US$9/month, US$7/month billed quarterly or US$4/month billed annually): no label, plus files, voice-note transcription, polls, scheduling, editing, reactions, deleting, and starting new conversations with send limits, and auto-reply (WA MCP notifies your own AI when someone writes to you, so it can answer; your AI sets it up and you turn it on in the web dashboard). Ask your AI to subscribe; it gives you a Stripe checkout link.
 
 ## Security and data
@@ -109,6 +110,6 @@ Your AI shows you a draft and asks before sending anything you didn't dictate.
 
 ## Support
 
-support@wa-mcp.com
+support@wa-mcp.com, or Walfred by WA MCP, our assistant on WhatsApp, at [+1 778 775 3534](https://wa.me/17787753534) (it passes you to a person when it can't help). Walfred answers questions about WA MCP; it never reads your chats.
 
 WA MCP is an independent product, not affiliated with or endorsed by WhatsApp LLC or Meta Platforms, Inc. WhatsApp is a trademark of WhatsApp LLC.
